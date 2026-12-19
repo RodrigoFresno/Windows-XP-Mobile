@@ -5968,7 +5968,7 @@ function asstApply(){
  el.innerHTML="";
  for(var i=0;i<(asstS.data.overlayCount||1);i++){
   var d=document.createElement("div");d.className="layer";
-  d.style.backgroundImage="url(assets/agents/"+asstS.name+"/map.png)";
+  d.style.backgroundImage='url("'+ASSET_MAP["assets/agents/"+asstS.name+"/map.png"]+'")';
   if(asstS.mapW)d.style.backgroundSize=Math.round(asstS.mapW*asstS.scale)+"px "+Math.round(asstS.mapH*asstS.scale)+"px";
   el.appendChild(d);
  }
